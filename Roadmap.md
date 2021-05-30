@@ -1,1 +1,0 @@
-minggu pertama : membuat wiki 
